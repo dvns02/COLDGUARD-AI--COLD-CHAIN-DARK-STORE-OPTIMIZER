@@ -3,6 +3,5 @@ pandas
 numpy
 xgboost
 scikit-learn
-ultralytics yolov8
 pillow
 opencv-python-headless
